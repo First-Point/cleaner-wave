@@ -4,8 +4,8 @@
 
 Cleaner Wave is a speaker cleaning and audio utility app for iOS and Android developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). It plays tuned sound frequencies that vibrate water and dust out of a phone's speaker mesh, and it bundles a tone generator, a speaker output test and a decibel meter for checking the result.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/cleaner-wave-water-remover/id6758241427)
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.cleanerwave.speaker.cleaner.water.remover)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/cleaner-wave-water-remover/id6758241427?pt=127606142&ct=github-cleaner-wave-readme&mt=8)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.cleanerwave.speaker.cleaner.water.remover&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dcleaner-wave)
 
 > This repository holds the public product documentation for Cleaner Wave.
 
@@ -17,7 +17,7 @@ Cleaner Wave is a speaker cleaning and audio utility app for iOS and Android dev
 | Platforms | iOS, Android |
 | Price | Free to download |
 | Category | Utilities |
-| Website | https://firstpoint.com.tr/apps/cleaner-wave |
+| Website | [https://firstpoint.com.tr/apps/cleaner-wave](https://firstpoint.com.tr/apps/cleaner-wave?utm_source=github&utm_medium=readme&utm_campaign=cleaner-wave) |
 | Privacy policy | https://firstpoint.com.tr/cleaner-wave/privacy-policy.html |
 | Terms | https://firstpoint.com.tr/cleaner-wave/terms-of-service.html |
 | Accessibility | https://firstpoint.com.tr/apps/cleaner-wave/accessibility |
@@ -52,7 +52,7 @@ When dust or water is blocking the mesh, clearing it restores clearer and louder
 **Can I pick the frequency myself?**
 Yes. The tone generator lets you set any frequency between 20 Hz and 20 kHz and choose the waveform.
 
-More questions are answered at https://firstpoint.com.tr/apps/cleaner-wave.
+More questions are answered at [https://firstpoint.com.tr/apps/cleaner-wave](https://firstpoint.com.tr/apps/cleaner-wave?utm_source=github&utm_medium=readme&utm_campaign=cleaner-wave).
 
 ## Screenshots
 
@@ -69,10 +69,10 @@ More questions are answered at https://firstpoint.com.tr/apps/cleaner-wave.
 
 ## Official links
 
-- Website: https://firstpoint.com.tr/apps/cleaner-wave
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/us/app/cleaner-wave-water-remover/id6758241427
-- Google Play: https://play.google.com/store/apps/details?id=app.cleanerwave.speaker.cleaner.water.remover
+- Website: [https://firstpoint.com.tr/apps/cleaner-wave](https://firstpoint.com.tr/apps/cleaner-wave?utm_source=github&utm_medium=readme&utm_campaign=cleaner-wave)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=cleaner-wave) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/us/app/cleaner-wave-water-remover/id6758241427](https://apps.apple.com/us/app/cleaner-wave-water-remover/id6758241427?pt=127606142&ct=github-cleaner-wave-readme&mt=8)
+- Google Play: [https://play.google.com/store/apps/details?id=app.cleanerwave.speaker.cleaner.water.remover](https://play.google.com/store/apps/details?id=app.cleanerwave.speaker.cleaner.water.remover&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dcleaner-wave)
 - Machine-readable facts: [app.json](app.json)
 
 ## License
